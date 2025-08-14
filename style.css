@@ -1,0 +1,60 @@
+body {
+    text-align: center;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #2c3e50, #4ca1af);
+    color: white;
+    min-height: 100vh;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.btn {
+    height: 200px;
+    width: 200px;
+    border-radius: 20%;
+    border: solid 5px rgba(255, 255, 255, 0.8);
+    margin: 1.5rem;
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.3);
+    cursor: pointer;
+    transition: transform 0.2s ease, box-shadow 0.3s ease;
+}
+
+.btn:hover {
+    transform: scale(1.08);
+    box-shadow: 0 12px 20px rgba(0, 0, 0, 0.5);
+}
+
+.box-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 2rem;
+}
+
+/* Color styles */
+.red { background: linear-gradient(145deg, #e74c3c, #c0392b); }
+.yellow { background: linear-gradient(145deg, #f1c40f, #d4ac0d); }
+.blue { background: linear-gradient(145deg, #3498db, #21618c); }
+.green { background: linear-gradient(145deg, #27ae60, #1e8449); }
+
+/* Flash effect */
+.flash {
+    background-color: white !important;
+    box-shadow: 0 0 20px white;
+}
+
+.userflash {
+    background-color: black !important;
+    box-shadow: 0 0 20px black;
+}
+
+/* Responsive for smaller screens */
+@media (max-width: 600px) {
+    .btn {
+        height: 120px;
+        width: 120px;
+        margin: 1rem;
+    }
+}
